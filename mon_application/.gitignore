@@ -1,0 +1,7 @@
+#Byte-comiled / optimized / Dll files
+__pyache__/
+*.py[cod]
+*$py.class
+#Environnement
+.venv/
+.env
