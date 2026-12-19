@@ -1,0 +1,28 @@
+{% extends 'base.html' %}
+{% load leaflet_tags %}
+{% load static %}
+
+{% block title %}
+Carte
+{% endblock %}
+
+{% block content %}
+{% leaflet_css %}
+{% leaflet_js %}
+
+<style>
+    .leaflet-container {
+        height: 600px;
+        width: 100%;
+    }
+</style>
+
+
+<script src="{% static 'js/map.js' %}"></script>
+
+
+<div class="container-fluid">
+    <h1>Carte</h1>
+    {% leaflet_map "carte" callback="window.map_init" %}
+</div>
+{% endblock %}
